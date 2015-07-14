@@ -12,6 +12,8 @@ Error returned: TypeError: unhashable type: ‘dict’
 
 Nodes and edges are not specified as NetworkX objects. This leaves you free to use meaningful items as nodes and edges. The most common choices are numbers or strings, but a node can be any hashable object (except None). http://networkx.github.io/documentation/latest/tutorial/tutorial.html 
 
+**Fix**
+
 **More**
 
 ‘dict’ is an unhashable type because mutable containers are not hashable. Hashable means an object has a hash value which never changes during its lifetime. It needs a __hash__ method and can be compared to other objects.
