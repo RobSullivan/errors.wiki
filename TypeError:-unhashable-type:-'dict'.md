@@ -14,6 +14,8 @@ Nodes and edges are not specified as NetworkX objects. This leaves you free to u
 
 **Fix**
 
+No fix yet, depends on what I want the node to represent.
+
 **More**
 
 ‘dict’ is an unhashable type because mutable containers are not hashable. Hashable means an object has a hash value which never changes during its lifetime. It needs a __hash__ method and can be compared to other objects.
