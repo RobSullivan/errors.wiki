@@ -18,3 +18,8 @@
     self._error_message(selector))
     pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it
 
+**Fix:** run `mongod` in separate cmd
+
+**What's happening?**
+
+
