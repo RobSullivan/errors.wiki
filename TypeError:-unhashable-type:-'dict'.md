@@ -14,7 +14,7 @@ Nodes and edges are not specified as NetworkX objects. This leaves you free to u
 
 **Fix**
 
-No fix yet, depends on what I want the node to represent.
+No fix yet, not settled on how to represent the data.
 
 **More**
 
