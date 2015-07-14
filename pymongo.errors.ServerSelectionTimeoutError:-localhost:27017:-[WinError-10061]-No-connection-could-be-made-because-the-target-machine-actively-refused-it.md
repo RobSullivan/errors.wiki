@@ -1,0 +1,20 @@
+    (reference_graph) C:\Users\r.sullivan\python_sandbox\reference_graph\reference_graph>python source_ref.py
+    Traceback (most recent call last):
+      File "source_ref.py", line 95, in <module>
+    seed_reference_list = [i['references'] for i in seed_article][0]
+     File "source_ref.py", line 95, in <listcomp>
+    seed_reference_list = [i['references'] for i in seed_article][0]
+    File "C:\Users\r.sullivan\python_sandbox\reference_graph\lib\site-packages\pymongo\cursor.py", line 977, in next
+    if len(self.__data) or self._refresh():
+    File "C:\Users\r.sullivan\python_sandbox\reference_graph\lib\site-packages\pymongo\cursor.py", line 902, in _refresh
+    self.__read_preference))
+    File "C:\Users\r.sullivan\python_sandbox\reference_graph\lib\site-packages\pymongo\cursor.py", line 813, in __send_message
+    **kwargs)
+    File "C:\Users\r.sullivan\python_sandbox\reference_graph\lib\site-packages\pymongo\mongo_client.py", line 728, in _send_message_with_response
+    server = topology.select_server(selector)
+    File "C:\Users\r.sullivan\python_sandbox\reference_graph\lib\site-packages\pymongo\topology.py", line 121, in select_server
+    address))
+    File "C:\Users\r.sullivan\python_sandbox\reference_graph\lib\site-packages\pymongo\topology.py", line 97, in select_servers
+    self._error_message(selector))
+    pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it
+
