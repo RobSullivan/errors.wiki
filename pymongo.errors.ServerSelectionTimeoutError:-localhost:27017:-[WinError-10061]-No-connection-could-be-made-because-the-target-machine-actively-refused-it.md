@@ -33,7 +33,7 @@ run `mongod` in separate cmd
 
 **More**
 
-has a `_refresh()` method which ‘Refreshes the cursor with more data from Mongo’
+cursor.py has a `_refresh()` method which ‘Refreshes the cursor with more data from Mongo’
 
 When advancing the cursor with a defined `next()` method if the cursor is empty a *StopIteration* is raised. Else a private attribute `_db` is assigned the value of the `collection.database`.
 
