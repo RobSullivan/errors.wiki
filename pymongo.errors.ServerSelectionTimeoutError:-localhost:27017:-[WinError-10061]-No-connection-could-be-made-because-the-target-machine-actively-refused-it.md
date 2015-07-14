@@ -1,3 +1,8 @@
+**What was I doing?**
+`python source_ref.py`
+
+**What was the Traceback?**
+    
     (reference_graph) C:\Users\r.sullivan\python_sandbox\reference_graph\reference_graph>python source_ref.py
     Traceback (most recent call last):
       File "source_ref.py", line 95, in <module>
@@ -18,8 +23,14 @@
     self._error_message(selector))
     pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [WinError 10061] No connection could be made because the target machine actively refused it
 
-**Fix:** run `mongod` in separate cmd
+**Why did it happen?** 
 
-**What's happening?**
+Didn't start the mongod server.
+
+**Fix**
+
+run `mongod` in separate cmd
+
+**More**
 
 
