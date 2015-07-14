@@ -33,4 +33,14 @@ run `mongod` in separate cmd
 
 **More**
 
+has a `_refresh()` method which ‘Refreshes the cursor with more data from Mongo’
+
+When advancing the cursor with a defined `next()` method if the cursor is empty a *StopIteration* is raised. Else a private attribute `_db` is assigned the value of the `collection.database`.
+
+if len(self._data) is true or self.__refresh() is true and then if self.__manipuate is true then it returns an item from the cursor
+
+Cursor can raise ConnectionFailure in _send_message() method
+
+topology.py - An internal class to monitor a topology of one or more servers.
+
 
