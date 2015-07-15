@@ -6,7 +6,11 @@ Trying to add a pymongo cursor object as a node of a graph using the next builti
 
 **What was the Traceback?**
 
-Error returned: TypeError: unhashable type: ‘dict’
+    Traceback (most recent call last):
+      File "<stdin>", line 1, in <module>
+      File "C:\Users\r.sullivan\python_sandbox\reference_graph\lib\site-packages\networkx\classes\graph.py", line 373, in add_node
+      if n not in self.node:
+     TypeError: unhashable type: 'dict'
 
 **Why did it happen?**
 
@@ -37,5 +41,4 @@ can do for i in node1 though.
 
 Do dicts implement iterator protocol?
 https://www.python.org/dev/peps/pep-0234/ 
-
 
